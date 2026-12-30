@@ -1,4 +1,4 @@
-Maintained fork of [dreamhead/mocogpt](https://github.com/dreamhead/mocogpt). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: MIT.
+Maintained fork of [dreamhead/mocogpt](https://github.com/dreamhead/mocogpt). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory.
 
 # MocoGPT
 
